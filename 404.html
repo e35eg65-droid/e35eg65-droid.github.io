@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>页面走失了 · BA4KZG</title>
+<meta name="robots" content="noindex">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%2308101e'/%3E%3Cg fill='none' stroke='%23ffb349' stroke-linecap='round' stroke-width='4.5'%3E%3Cpath d='M22.5 43a13.5 13.5 0 0 1 19 0'/%3E%3Cpath d='M16 47.5a22.5 22.5 0 0 1 32 0' stroke-opacity='.66'/%3E%3Cpath d='M9.5 52a31.5 31.5 0 0 1 45 0' stroke-opacity='.38'/%3E%3C/g%3E%3Ccircle cx='32' cy='52' r='3.6' fill='%237fd3ff'/%3E%3C/svg%3E">
+<style>
+  :root { color-scheme: dark; }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0; min-height: 100vh; display: grid; place-items: center; text-align: center;
+    background:
+      radial-gradient(900px 520px at 78% -8%, rgba(255,150,40,.13), transparent 62%),
+      radial-gradient(800px 480px at 8% 10%, rgba(42,106,214,.18), transparent 65%),
+      linear-gradient(180deg, #060c16, #04070d);
+    color: #d9e7f7; padding: 32px 22px;
+    font-family: system-ui, -apple-system, "Segoe UI", "Noto Sans SC", "PingFang SC", "Microsoft YaHei", sans-serif;
+  }
+  .eyebrow {
+    display: inline-flex; align-items: center; gap: 10px; font-family: Consolas, ui-monospace, monospace;
+    font-size: .72rem; letter-spacing: .28em; text-transform: uppercase; color: #ffb349; margin: 0 0 14px;
+  }
+  .eyebrow::before { content: ""; width: 22px; height: 1px; background: #ffb349; }
+  h1 { font-family: Consolas, ui-monospace, monospace; font-size: clamp(4.5rem, 18vw, 9rem); line-height: .95; margin: 0; color: #fff; letter-spacing: .02em; }
+  p { color: #8fa5c0; max-width: 42ch; margin: 18px auto 28px; line-height: 1.9; }
+  .actions { display: flex; gap: 10px; justify-content: center; flex-wrap: wrap; }
+  a {
+    display: inline-flex; align-items: center; gap: 8px; padding: 12px 20px; border-radius: 999px;
+    text-decoration: none; font-weight: 600; font-size: .92rem; border: 1px solid rgba(137,177,229,.28);
+    color: #d9e7f7; transition: transform .2s, background .2s, border-color .2s;
+  }
+  a:hover { transform: translateY(-1px); border-color: rgba(255,179,73,.55); background: rgba(255,179,73,.1); }
+  a.primary { background: linear-gradient(180deg, #ffc266, #f5a638); color: #23150a; border-color: transparent; }
+  a.primary:hover { background: linear-gradient(180deg, #ffd08a, #ffb349); }
+  .sign { margin-top: 44px; font-family: Consolas, ui-monospace, monospace; font-size: .76rem; letter-spacing: .22em; color: #6b819b; }
+</style>
+</head>
+<body>
+<main>
+  <p class="eyebrow">Error 404 · 信号丢失</p>
+  <h1>404</h1>
+  <p>这个页面没有收到信号。可能是链接变了，也可能是呼号打错了——回到台站首页再试一次吧。</p>
+  <div class="actions">
+    <a class="primary" id="home" href="/">返回台站首页</a>
+    <a href="javascript:history.back()">返回上一页</a>
+  </div>
+  <p class="sign">73 DE BA4KZG</p>
+</main>
+<script>
+  // GitHub Pages 项目站点位于 /<repo>/ 之下，按当前路径推断站点根
+  (function () {
+    var segs = location.pathname.split("/").filter(Boolean);
+    if (segs.length > 1) document.getElementById("home").setAttribute("href", "/" + segs[0] + "/");
+  })();
+</script>
+</body>
+</html>

@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>打印 QSL 卡 · BA4KZG</title>
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#050a12">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<style>
+  :root { color-scheme: dark; }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0; padding: 28px 18px 60px; min-height: 100vh;
+    background: radial-gradient(900px 500px at 75% -10%, rgba(255,150,40,.12), transparent 62%),
+                linear-gradient(180deg, #060c16, #04070d);
+    color: #d9e7f7;
+    font-family: system-ui, -apple-system, "Segoe UI", "Noto Sans SC", "PingFang SC", "Microsoft YaHei", sans-serif;
+  }
+  header { max-width: 5.5in; margin: 0 auto 26px; }
+  .eyebrow {
+    display: inline-flex; align-items: center; gap: 10px; margin: 0 0 10px;
+    font-family: Consolas, ui-monospace, monospace; font-size: .7rem; letter-spacing: .26em;
+    text-transform: uppercase; color: #ffb349;
+  }
+  .eyebrow::before { content: ""; width: 22px; height: 1px; background: #ffb349; }
+  h1 { font-size: 1.35rem; margin: 0 0 8px; }
+  p { margin: 0 0 14px; color: #8fa5c0; font-size: .86rem; line-height: 1.8; }
+  .toolbar { display: flex; gap: 10px; flex-wrap: wrap; }
+  button, a.back {
+    display: inline-flex; align-items: center; gap: 8px; padding: 10px 18px; border-radius: 999px;
+    border: 1px solid rgba(137,177,229,.3); background: rgba(255,255,255,.04); color: #d9e7f7;
+    font: inherit; font-size: .86rem; font-weight: 600; text-decoration: none; cursor: pointer;
+  }
+  button.primary { background: linear-gradient(180deg, #ffc266, #f5a638); color: #23150a; border-color: transparent; }
+  button:hover, a.back:hover { border-color: rgba(255,179,73,.55); }
+  .sheet { margin: 0 auto 28px; width: 5.5in; max-width: 100%; }
+  .card {
+    width: 5.5in; height: 3.5in; max-width: 100%;
+    background: #060d18; border-radius: 6px; overflow: hidden;
+    box-shadow: 0 24px 50px -28px #000, 0 0 0 1px rgba(137,177,229,.25);
+  }
+  .card img { display: block; width: 100%; height: 100%; object-fit: cover; }
+  .caption {
+    margin: 8px 0 0; font-family: Consolas, ui-monospace, monospace; font-size: .68rem;
+    letter-spacing: .16em; color: #6b819b; text-transform: uppercase;
+  }
+  @page { size: 5.5in 3.5in; margin: 0; }
+  @media print {
+    :root { color-scheme: light; }
+    body { background: #fff; padding: 0; margin: 0; }
+    header, .caption { display: none !important; }
+    .sheet { margin: 0; width: 5.5in; page-break-after: always; }
+    .sheet:last-of-type { page-break-after: auto; }
+    .card { box-shadow: none; border-radius: 0; width: 5.5in; height: 3.5in; }
+  }
+</style>
+</head>
+<body>
+<header>
+  <p class="eyebrow">BA4KZG · QSL Card</p>
+  <h1>打印 QSL 卡（正反面）</h1>
+  <p>页面已按 <strong>5.5 × 3.5 英寸（140 × 89 mm）</strong> 设定纸张，打印时请选择「实际大小 / 100%」，不要勾选「适应页面」，双面打印即可得到一张标准 QSL 卡。</p>
+  <div class="toolbar">
+    <button class="primary" type="button" onclick="window.print()">打印 / 存为 PDF</button>
+    <a class="back" href="index.html#qsl">← 返回 QSL 页面</a>
+  </div>
+</header>
+
+<div class="sheet">
+  <div class="card"><img src="assets/img/qsl-front.jpg" alt="QSL 卡正面：呼号 BA4KZG、王景宇、山东省济宁市" width="1650" height="1050"></div>
+  <p class="caption">Front · 正面</p>
+</div>
+
+<div class="sheet">
+  <div class="card"><img src="assets/img/qsl-back.jpg" alt="QSL 卡背面：通联确认表格与签名栏" width="1650" height="1050"></div>
+  <p class="caption">Back · 背面</p>
+</div>
+</body>
+</html>

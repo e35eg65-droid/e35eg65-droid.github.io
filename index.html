@@ -1,0 +1,512 @@
+﻿<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<script>document.documentElement.className += ' js';</script>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>王景宇 BA4KZG · 业余无线电台 ｜ 山东济宁</title>
+<meta name="description" content="王景宇（呼号 BA4KZG）的个人业余无线电台主页：A 类操作证书、宝锋 UV-5R、三张 ARISS SSTV Award 证书、自制 QSL 卡、科普文章与《业余无线电频率速查手册》。">
+<meta name="author" content="王景宇 BA4KZG">
+<meta name="theme-color" content="#050a12">
+<link rel="canonical" href="https://e35eg65-droid.github.io/">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="icon" href="assets/img/favicon-32.png" sizes="32x32" type="image/png">
+<link rel="apple-touch-icon" href="assets/img/apple-touch-icon.png">
+<link rel="stylesheet" href="assets/css/site.css">
+
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://e35eg65-droid.github.io/">
+<meta property="og:title" content="王景宇 BA4KZG · 业余无线电台">
+<meta property="og:description" content="A 类操作证书 · 宝锋 UV-5R · 三张 ARISS SSTV Award · QSL 卡与科普作品。">
+<meta property="og:image" content="https://e35eg65-droid.github.io/assets/img/og-image.jpg">
+<meta property="og:locale" content="zh_CN">
+<meta name="twitter:card" content="summary_large_image">
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Person",
+  "name": "王景宇",
+  "alternateName": "BA4KZG",
+  "email": "mailto:e35eg65@gmail.com",
+  "jobTitle": "业余无线电操作者（A 类）",
+  "address": { "@type": "PostalAddress", "addressLocality": "济宁市", "addressRegion": "山东省", "addressCountry": "CN" },
+  "knowsAbout": ["业余无线电", "ARISS SSTV", "VHF/UHF 通联", "QSL 卡片交换"]
+}
+</script>
+</head>
+<body>
+<a class="skip-link" href="#main">跳到主要内容</a>
+<div class="backdrop" aria-hidden="true"></div>
+
+<header class="nav" id="nav">
+  <div class="nav__inner">
+    <a class="brand" href="index.html" aria-label="BA4KZG 首页">
+      <span class="brand__mark" aria-hidden="true">
+        <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="#ffb349" stroke-width="2" stroke-linecap="round">
+          <path d="M5 19a10 10 0 0 1 14 0"/><path d="M8 19a6.5 6.5 0 0 1 8 0"/><circle cx="12" cy="19.2" r="1.4" fill="#7fd3ff" stroke="none"/>
+        </svg>
+      </span>
+      <span>
+        <span class="brand__call">BA4KZG</span>
+        <span class="brand__name">王景宇 · 山东济宁</span>
+      </span>
+    </a>
+    <button class="nav__toggle" id="navToggle" aria-expanded="false" aria-controls="navLinks" aria-label="打开菜单">
+      <span></span>
+    </button>
+    <nav class="nav__links" id="navLinks" aria-label="页面导航">
+      <a class="nav__link" href="#about">关于我</a>
+      <a class="nav__link" href="#station">电台</a>
+      <a class="nav__link" href="#awards">证书</a>
+      <a class="nav__link" href="#qsl">QSL</a>
+      <a class="nav__link" href="#works">作品</a>
+      <a class="nav__link" href="#contact">联系</a>
+      <span class="nav__clock" title="协调世界时">UTC <b id="navClock">--:--:--</b></span>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <!-- ============================================================ hero -->
+  <section class="hero">
+    <div class="wrap">
+      <div class="hero__grid">
+        <div class="hero__intro">
+          <p class="hero__eyebrow"><span class="dot"></span> Amateur Radio Station · 业余无线电台</p>
+          <h1 class="hero__name">王景宇 <small>Wang Jingyu</small></h1>
+          <div class="callsign" id="callsign" aria-label="呼号 BA4KZG" role="img">
+            <span>B</span><span>A</span><span>4</span><span>K</span><span>Z</span><span>G</span>
+          </div>
+          <ul class="hero__meta">
+            <li>A 类操作证书</li>
+            <li><span class="mono">2026-07-27</span> 发证</li>
+            <li>山东省济宁市</li>
+            <li><span class="mono">CQ 24 / ITU 44</span></li>
+          </ul>
+          <p class="hero__lead">
+            2026 年 7 月 27 日取得 A 类业余无线电台操作技术能力证书，设台于山东济宁。
+            日常守听 <strong>145.800 MHz</strong>，把国际空间站传下来的 SSTV 图像一张张解出来；
+            也写一点科普，把这项「看不见的爱好」讲给别人听。
+          </p>
+          <div class="hero__actions">
+            <a class="btn btn--primary" href="#awards">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="9" r="5"/><path d="M8 13.5 7 22l5-2.6L17 22l-1-8.5"/></svg>
+              查看 ARISS 证书
+            </a>
+            <button class="btn" type="button" id="morseBtn" aria-pressed="false">
+              <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5.2v13.6L19 12z"/></svg>
+              <span id="morseLabel">播放呼号电码</span>
+            </button>
+            <button class="btn" type="button" data-copy="e35eg65@gmail.com">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2.5"/><path d="m3.5 7 8.5 6 8.5-6"/></svg>
+              复制邮箱
+            </button>
+          </div>
+          <p class="hero__qso"><b>CQ CQ CQ DE BA4KZG</b> · 145.800 MHz · 73</p>
+        </div>
+
+        <aside class="console" aria-label="电台状态面板">
+          <div class="console__bar">
+            <span class="led" aria-hidden="true"></span>
+            <span>STATION BA4KZG</span>
+            <span class="rx">RX 145.800</span>
+          </div>
+          <div class="spectrum">
+            <canvas id="spectrum" width="600" height="128" aria-hidden="true"></canvas>
+            <div class="spectrum__axis"><span>144.000</span><span>145.000</span><span>146.000 MHz</span></div>
+          </div>
+          <dl class="console__rows">
+            <div class="console__row"><dt>呼号</dt><dd>BA4KZG</dd></div>
+            <div class="console__row"><dt>类别</dt><dd>A 类</dd></div>
+            <div class="console__row"><dt>设备</dt><dd>UV-5R</dd></div>
+            <div class="console__row"><dt>功率</dt><dd>5 W</dd></div>
+            <div class="console__row"><dt>频段</dt><dd>144 / 430</dd></div>
+            <div class="console__row"><dt>天线</dt><dd>原装</dd></div>
+          </dl>
+          <div class="console__foot">
+            <span id="consoleClock">UTC --:--:--</span>
+            <span class="vu" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></span>
+            <span>ARISS · RX ONLY</span>
+          </div>
+        </aside>
+      </div>
+    </div>
+  </section>
+
+  <div class="ticker" aria-hidden="true">
+    <div class="ticker__track">
+      <span>CQ CQ CQ DE BA4KZG</span><span>·</span><span>QTH 山东省济宁市 · CQ 24 / ITU 44</span><span>·</span>
+      <span>ARISS SSTV AWARD <b>331125 / 330693 / 351578</b></span><span>·</span>
+      <span>145.800 MHz SSTV · RX ONLY</span><span>·</span>
+      <span>A 类 · 30–3000 MHz · ≤ 25 W</span><span>·</span>
+      <span>73 DE BA4KZG</span><span>·</span>
+      <span>CQ CQ CQ DE BA4KZG</span><span>·</span><span>QTH 山东省济宁市 · CQ 24 / ITU 44</span><span>·</span>
+      <span>ARISS SSTV AWARD <b>331125 / 330693 / 351578</b></span><span>·</span>
+      <span>145.800 MHz SSTV · RX ONLY</span><span>·</span>
+      <span>A 类 · 30–3000 MHz · ≤ 25 W</span><span>·</span>
+      <span>73 DE BA4KZG</span><span>·</span>
+    </div>
+  </div>
+
+  <!-- =========================================================== about -->
+  <section class="section" id="about">
+    <div class="wrap">
+      <div class="section__head" data-reveal>
+        <div>
+          <p class="eyebrow">About</p>
+          <h2 class="section__title">关于我</h2>
+        </div>
+        <p class="section__desc">一个把「业余」两个字当真的人：不为营业，只为自训、互信与技术。</p>
+      </div>
+      <div class="about__grid">
+        <div class="prose" data-reveal>
+          <p>我是王景宇，2026 年 7 月 27 日通过业余无线电台操作技术能力验证（A 类），拿到属于自己的呼号 <span class="hl">BA4KZG</span>。它由五六个字符组成，却是这个星球上唯一的、属于我的电台地址。</p>
+          <p>按现行《业余无线电台管理办法》（工业和信息化部令第 67 号），A 类可以申请设置、使用 <strong>30–3000 MHz</strong> 频段、最大发射功率不超过 <strong>25 瓦</strong> 的电台。我的第一部电台是宝锋 UV-5R：5 瓦、双段、128 个信道，价格不高，却足够把本地中继、邻近的友台，以及国际空间站的声音一起收进来。</p>
+          <p>我偏爱「收」。空间站上的业余电台功率大，一部手台加原装天线就能收到它下发的 SSTV 图像——图像被编码成一段「唱歌」的声音，几十秒一张，慢慢唱完。2026 年下半年，我把 Series 33–35 的图像一张张解出来提交，换来三张 ARISS SSTV Award 证书，也因此把「听」这件事做成了可以拿出来看的成绩。</p>
+          <p>这个站点是台站主页，也是作品集：证书、自己设计的 QSL 卡、一篇讲清楚业余无线电的科普长文，还有一本整理的《业余无线电频率速查手册》。如果哪天在频率上遇到，请务必给我一个信号报告。<strong>73！</strong></p>
+        </div>
+        <div class="idcard" data-reveal>
+          <p class="idcard__label">Station License · 台站信息</p>
+          <dl>
+            <div class="idcard__row"><dt>姓名</dt><dd>王景宇</dd></div>
+            <div class="idcard__row"><dt>呼号</dt><dd class="mono">BA4KZG</dd></div>
+            <div class="idcard__row"><dt>操作类别</dt><dd>A 类</dd></div>
+            <div class="idcard__row"><dt>发证日期</dt><dd>2026 年 7 月 27 日</dd></div>
+            <div class="idcard__row"><dt>设台地</dt><dd>山东省济宁市</dd></div>
+            <div class="idcard__row"><dt>分区</dt><dd class="mono">CQ 24 · ITU 44</dd></div>
+            <div class="idcard__row"><dt>网格参考</dt><dd class="mono">OM85（市区）</dd></div>
+            <div class="idcard__row"><dt>常用设备</dt><dd>宝锋 UV-5R</dd></div>
+            <div class="idcard__row"><dt>电子邮箱</dt><dd class="mono">e35eg65@gmail.com</dd></div>
+          </dl>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========================================================= station -->
+  <section class="section" id="station">
+    <div class="wrap">
+      <div class="section__head" data-reveal>
+        <div>
+          <p class="eyebrow">Station</p>
+          <h2 class="section__title">电台与频点</h2>
+        </div>
+        <p class="section__desc">一部 5 瓦手台，一副原装天线，和一份对频率的敬畏。</p>
+      </div>
+
+      <div class="station__grid">
+        <article class="card" data-reveal>
+          <p class="card__kicker">Equipment</p>
+          <h3 class="card__title">我的电台</h3>
+          <p class="card__sub">宝锋 UV-5R · 双段手持电台</p>
+          <div class="rig">
+            <svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" aria-hidden="true">
+              <rect x="15" y="12" width="18" height="30" rx="4"/>
+              <rect x="19" y="17" width="10" height="7" rx="1.5"/>
+              <path d="M24 12V5M19.5 9.5 24 5l4.5 4.5"/>
+              <circle cx="24" cy="31" r="3.2"/>
+              <path d="M20.5 37h7"/>
+            </svg>
+            <div>
+              <p class="rig__name">宝锋 UV-5R</p>
+              <p class="rig__spec">5 W · 144–146 / 430–440 MHz</p>
+            </div>
+          </div>
+          <ul class="spec-list">
+            <li><span>频段</span><b>144–146 / 430–440 MHz</b></li>
+            <li><span>最大功率</span><b>5 W</b></li>
+            <li><span>信道数</span><b>128</b></li>
+            <li><span>亚音</span><b>CTCSS / DCS</b></li>
+            <li><span>天线</span><b>原装橡胶天线</b></li>
+            <li><span>主要用途</span><b>本地中继 · 卫星收听</b></li>
+          </ul>
+          <p class="note">A 类权限内使用：30–3000 MHz、最大发射功率不超过 25 W。<strong>每次发射前，先确认频率归属与当地规定。</strong></p>
+        </article>
+
+        <article class="card" data-reveal>
+          <p class="card__kicker">Listening</p>
+          <h3 class="card__title">收听国际空间站</h3>
+          <p class="card__sub">ARISS SSTV · 只收不发，不需要操作证书，也不构成发射</p>
+          <ol class="steps">
+            <li>
+              <b>查过境</b>
+              <p>用 Look4Sat 之类的卫星追踪软件，找到 ISS 从你头顶经过的时间窗口。</p>
+            </li>
+            <li>
+              <b>调频率</b>
+              <p>手台设到 145.800 MHz、NFM（窄带调频），等它从地平线升起。</p>
+            </li>
+            <li>
+              <b>解图像</b>
+              <p>用 Robot36 等 SSTV 软件对着扬声器解码，图像会一段一段「唱」出来。</p>
+            </li>
+            <li>
+              <b>交作业</b>
+              <p>把解出的图像提交给 ARISS，就能收到属于这一期的纪念证书。</p>
+            </li>
+          </ol>
+          <p class="note">SSTV 活动窗口与频率以 <strong>ARISS 官方公告</strong>为准；接收时把天线尽量对着空间站方向，效果会好很多。</p>
+        </article>
+
+        <article class="card card--wide" data-reveal>
+          <p class="card__kicker">Frequencies</p>
+          <h3 class="card__title">与空间站有关的几个频点</h3>
+          <table class="freq-table">
+            <caption>仅列 ARISS 相关频点，完整波段规划见《业余无线电频率速查手册》</caption>
+            <thead>
+              <tr><th scope="col">频率</th><th scope="col">用途</th><th scope="col">说明</th></tr>
+            </thead>
+            <tbody>
+              <tr><td>145.800 MHz</td><td>SSTV 图像 / 语音下行</td><td>NFM 接收，手台原装天线即可尝试</td></tr>
+              <tr><td>145.825 MHz</td><td>APRS 数字中继</td><td>可收发数据包，需终端与终端软件</td></tr>
+              <tr><td>437.800 MHz</td><td>跨段中继上行</td><td>需要定向天线与稳定指向，入门阶段先听</td></tr>
+              <tr><td>144–146 MHz</td><td>2 m 业余频段</td><td>中国 A 类可用的 VHF 主频段</td></tr>
+              <tr><td>430–440 MHz</td><td>70 cm 业余频段</td><td>中国 A 类可用的 UHF 主频段</td></tr>
+            </tbody>
+          </table>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========================================================== awards -->
+  <section class="section" id="awards">
+    <div class="wrap">
+      <div class="section__head" data-reveal>
+        <div>
+          <p class="eyebrow">Awards</p>
+          <h2 class="section__title">三张 ARISS SSTV 证书</h2>
+        </div>
+        <p class="section__desc">ARISS SSTV Award 颁发给在国际空间站 SSTV 活动中成功接收并提交图像的操作者。三张证书对应 Series 33–35，编号即获奖编号。</p>
+      </div>
+
+      <div class="awards__grid">
+        <article class="award" data-reveal>
+          <a class="award__media" href="assets/img/award-331125.jpg" data-lightbox data-caption="ARISS SSTV Award No. 331125 · Series 33 · 学生教育 2026">
+            <img src="assets/img/award-331125.jpg" alt="ARISS SSTV Award 证书，编号 331125，王景宇 BA4KZG，Series 33 学生教育 2026" width="849" height="1200" loading="lazy" decoding="async">
+          </a>
+          <div class="award__body">
+            <p class="award__series"><span class="badge badge--amber">Series 33</span> 2026</p>
+            <h3 class="award__title">学生教育 2026<small>Student Education 2026</small></h3>
+            <dl class="award__meta">
+              <div><dt>证书编号</dt><dd>331125</dd></div>
+              <div><dt>活动窗口</dt><dd>10-02 — 10-06</dd></div>
+            </dl>
+            <p class="award__desc">图像内容：中小学与大学里的教育活动。</p>
+          </div>
+        </article>
+
+        <article class="award" data-reveal>
+          <a class="award__media" href="assets/img/award-330693.jpg" data-lightbox data-caption="ARISS SSTV Award No. 330693 · Series 34 · ARISS 硬件">
+            <img src="assets/img/award-330693.jpg" alt="ARISS SSTV Award 证书，编号 330693，王景宇 BA4KZG，Series 34 ARISS Hardware" width="849" height="1200" loading="lazy" decoding="async">
+          </a>
+          <div class="award__body">
+            <p class="award__series"><span class="badge badge--amber">Series 34</span> 2026</p>
+            <h3 class="award__title">ARISS 硬件<small>ARISS Hardware</small></h3>
+            <dl class="award__meta">
+              <div><dt>证书编号</dt><dd>330693</dd></div>
+              <div><dt>活动窗口</dt><dd>10-22 — 10-26</dd></div>
+            </dl>
+            <p class="award__desc">图像内容：安装在 ISS 上的 ARISS 业余无线电设备。</p>
+          </div>
+        </article>
+
+        <article class="award" data-reveal>
+          <a class="award__media" href="assets/img/award-351578.jpg" data-lightbox data-caption="ARISS SSTV Award No. 351578 · Series 35 · 太空记忆">
+            <img src="assets/img/award-351578.jpg" alt="ARISS SSTV Award 证书，编号 351578，王景宇 BA4KZG，Series 35 Space Memories" width="849" height="1200" loading="lazy" decoding="async">
+          </a>
+          <div class="award__body">
+            <p class="award__series"><span class="badge badge--amber">Series 35</span> 2026</p>
+            <h3 class="award__title">太空记忆<small>Space Memories</small></h3>
+            <dl class="award__meta">
+              <div><dt>证书编号</dt><dd>351578</dd></div>
+              <div><dt>活动窗口</dt><dd>11-09 — 11-16</dd></div>
+            </dl>
+            <p class="award__desc">图像内容：与航天、ISS 和 ARISS 相关的历史事件。</p>
+          </div>
+        </article>
+      </div>
+
+      <div class="awards__foot" data-reveal>
+        <p><b>关于这些证书：</b>三张证书均由 ARISS 颁发并署名，署名官员包括 RV3DR、KA3HDO、DG6BCE、KW4WZ、SP3QFE、SQ3OOK；证书上的呼号与姓名均为 BA4KZG / 王景宇。点击证书可查看原图。</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================================= qsl -->
+  <section class="section" id="qsl">
+    <div class="wrap">
+      <div class="section__head" data-reveal>
+        <div>
+          <p class="eyebrow">QSL Card</p>
+          <h2 class="section__title">交换一张 QSL 卡</h2>
+        </div>
+        <p class="section__desc">QSL 卡是业余无线电的明信片：一方寄出，一方回卡，用来确认「我们确实通过话」。</p>
+      </div>
+
+      <div class="qsl__grid">
+        <div data-reveal>
+          <div class="flip" id="qslFlip">
+            <div class="flip__inner">
+              <figure class="flip__face flip__face--front">
+                <img src="assets/img/qsl-front.jpg" alt="QSL 卡正面：呼号 BA4KZG、姓名王景宇、QTH 山东省济宁市、CQ 24 / ITU 44" width="1650" height="1050" loading="lazy" decoding="async">
+              </figure>
+              <figure class="flip__face flip__face--back">
+                <img src="assets/img/qsl-back.jpg" alt="QSL 卡背面：通联确认表格，含日期、频率、模式、RST、确认项目与签名栏" width="1650" height="1050" loading="lazy" decoding="async">
+              </figure>
+            </div>
+          </div>
+          <div class="flip__controls">
+            <button class="chip-btn is-active" type="button" data-face="front">正面</button>
+            <button class="chip-btn" type="button" data-face="back">背面</button>
+            <button class="chip-btn" type="button" id="flipToggle">翻转</button>
+          </div>
+          <div class="qsl__dl">
+            <a class="chip-btn" href="qsl-print.html">打印版（5.5 × 3.5 英寸）</a>
+            <a class="chip-btn" href="assets/img/qsl-front.jpg" download="BA4KZG-QSL-front.jpg">下载正面 JPG</a>
+            <a class="chip-btn" href="assets/img/qsl-back.jpg" download="BA4KZG-QSL-back.jpg">下载背面 JPG</a>
+          </div>
+        </div>
+
+        <div class="prose" data-reveal>
+          <p>这张卡是我自己排的：正面放呼号、姓名与 QTH，背面留出可以直接打印填写的通联确认栏。尺寸 1650 × 1050 px，约合 5.5 × 3.5 英寸、300 dpi，拿去冲印就能用。</p>
+          <p>如果收到过我的信号——哪怕只是收听——都欢迎来一张卡；想单纯打个招呼也可以。</p>
+          <p class="note">纸质卡：邮件联系我拿通信地址；电子卡：直接把填好的卡发到邮箱，我回寄 PDF。<strong>每一张卡我都会回。</strong></p>
+          <p style="margin-top:18px">
+            <a class="btn btn--ghost" href="mailto:e35eg65@gmail.com?subject=QSL%20BA4KZG">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2.5"/><path d="m3.5 7 8.5 6 8.5-6"/></svg>
+              发邮件索取 QSL
+            </a>
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- =========================================================== works -->
+  <section class="section" id="works">
+    <div class="wrap">
+      <div class="section__head" data-reveal>
+        <div>
+          <p class="eyebrow">Works</p>
+          <h2 class="section__title">作品</h2>
+        </div>
+        <p class="section__desc">写下来的、排出来的、听下来的——都在这里。</p>
+      </div>
+
+      <div class="works__grid">
+        <article class="work work--wide" data-reveal>
+          <a class="work__media" href="article.html" aria-label="阅读文章：什么是业余无线电">
+            <img src="assets/img/cover-article.jpg" alt="文章封面：什么是业余无线电，作者王景宇 BA4KZG" width="1600" height="900" loading="lazy" decoding="async">
+          </a>
+          <div class="work__body">
+            <p class="work__tag">科普文章</p>
+            <h3 class="work__title">什么是业余无线电</h3>
+            <p class="work__text">从资格考试、操作证等级、电台执照与呼号，到中继台、通联礼仪、ARISS SSTV 与呼号里的国家主权——一篇写给完全没接触过的人的入门长文。</p>
+            <div class="work__links">
+              <a href="article.html">在线阅读 →</a>
+              <a href="files/what-is-ham-radio.pdf" download>下载 PDF（4 页）</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="work work--third" data-reveal>
+          <a class="work__media" href="files/frequency-quick-reference.pdf" target="_blank" rel="noopener">
+            <img src="assets/img/cover-handbook.jpg" alt="《业余无线电频率速查手册》封面" width="1200" height="750" loading="lazy" decoding="async">
+          </a>
+          <div class="work__body">
+            <p class="work__tag">工具书</p>
+            <h3 class="work__title">业余无线电频率速查手册</h3>
+            <p class="work__text">整理 HF / VHF / UHF 常用频点、法规要点、卫星与中继频率，做成能直接打在手里的速查表。</p>
+            <div class="work__links">
+              <a href="files/frequency-quick-reference.pdf" target="_blank" rel="noopener">PDF</a>
+              <a href="files/frequency-quick-reference.xlsx" download>Excel</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="work work--third" data-reveal>
+          <a class="work__media" href="assets/img/works-cannon.jpg" data-lightbox data-caption="旅顺 203 高地 · 古炮台（照片叠加呼号 BA4KZG，可作 QSL 配图）">
+            <img src="assets/img/works-cannon.jpg" alt="旅顺 203 高地的古炮台，照片上叠加了呼号 BA4KZG 与 QTH 信息" width="1700" height="1148" loading="lazy" decoding="async">
+          </a>
+          <div class="work__body">
+            <p class="work__tag">摄影</p>
+            <h3 class="work__title">旅顺 203 高地 · 古炮台</h3>
+            <p class="work__text">在旅顺 203 高地拍到的一门岸防炮。加呼号水印之后，它就成了很合适的一张 QSL 配图。</p>
+            <div class="work__links">
+              <a href="assets/img/works-cannon.jpg" data-lightbox data-caption="旅顺 203 高地 · 古炮台">查看大图</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="work work--third" data-reveal>
+          <a class="work__media" href="assets/img/cover-sstv.jpg" data-lightbox data-caption="ARISS SSTV Series 33–35 · 三次活动的接收记录">
+            <img src="assets/img/cover-sstv.jpg" alt="ARISS SSTV Series 33 至 35 的活动封面，含三张证书编号" width="1200" height="750" loading="lazy" decoding="async">
+          </a>
+          <div class="work__body">
+            <p class="work__tag">收听实践</p>
+            <h3 class="work__title">把 ISS 的图像解出来</h3>
+            <p class="work__text">Series 33–35 三次 SSTV 活动的接收记录，最终变成三张 ARISS 证书。</p>
+            <div class="work__links">
+              <a href="#awards">查看证书 →</a>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========================================================= contact -->
+  <section class="section" id="contact">
+    <div class="wrap">
+      <div class="contact" data-reveal>
+        <div class="contact__grid">
+          <div>
+            <p class="eyebrow">Contact</p>
+            <h2>在电波里找我</h2>
+            <p>如果你也在济宁附近，或者只是想聊聊 SDR、天线和 SSTV，写信给我。邮件我会看，频率上随缘。</p>
+            <div class="mailbox">
+              <a href="mailto:e35eg65@gmail.com">e35eg65@gmail.com</a>
+              <button class="chip-btn" type="button" data-copy="e35eg65@gmail.com">复制</button>
+            </div>
+            <p class="phonetic" style="margin-top:26px">
+              BA4KZG = <b>B</b>ravo · <b>A</b>lpha · <b>4</b> · <b>K</b>ilo · <b>Z</b>ulu · <b>G</b>olf
+            </p>
+          </div>
+          <div class="idcard" style="background:rgba(6,12,21,.55)">
+            <p class="idcard__label">On Air · 守听</p>
+            <dl>
+              <div class="idcard__row"><dt>常守频点</dt><dd class="mono">145.800</dd></div>
+              <div class="idcard__row"><dt>工作模式</dt><dd>NFM / SSTV</dd></div>
+              <div class="idcard__row"><dt>收听窗口</dt><dd>按 ISS 过境</dd></div>
+              <div class="idcard__row"><dt>回卡方式</dt><dd>支持电子卡</dd></div>
+            </dl>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="footer">
+  <div class="wrap footer__inner">
+    <p style="margin:0">© 2026 王景宇 <span class="mono">BA4KZG</span> · 个人业余无线电台主页</p>
+    <p style="margin:0">本站与 ARISS、IARU、CRAC 等机构无隶属关系；频点与法规信息以官方发布为准。</p>
+    <p class="footer__clock" style="margin:0">UTC <b id="footClock">--:--:--</b> · 最近更新 2026-12-03</p>
+  </div>
+</footer>
+
+<div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="证书大图" hidden>
+  <button class="lightbox__close" type="button" id="lightboxClose" aria-label="关闭">✕</button>
+  <figure class="lightbox__figure">
+    <img id="lightboxImg" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" alt="证书大图">
+    <figcaption class="lightbox__caption" id="lightboxCaption"></figcaption>
+  </figure>
+</div>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script src="assets/js/site.js" defer></script>
+</body>
+</html>
