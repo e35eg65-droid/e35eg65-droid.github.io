@@ -74,7 +74,7 @@ npx serve .
 
 ```
 .
-├── index.html               首页：台站状态面板、关于、电台与频点、三张证书、QSL、作品、联系
+├── index.html               首页：台站证件（身份证式）、ARISS 证书、QSL 卡、作品、联系
 ├── article.html             科普长文《什么是业余无线电》（含目录、两张地图、PDF 下载）
 ├── qsl-print.html           QSL 卡打印页（按 5.5 × 3.5 英寸排版，可直接双面打印）
 ├── 404.html                 自定义 404（自带样式，不依赖外部 CSS）
@@ -84,8 +84,8 @@ npx serve .
 ├── CNAME.example           自定义域名模板
 ├── README.md
 ├── assets
-│   ├── css/site.css        全部样式（设计变量、深浅两套排版、响应式、打印样式）
-│   ├── js/site.js          UTC 时钟、频谱动画、摩尔斯电码播放、浅色灯箱、QSL 翻转、复制、滚动揭示
+│   ├── css/site.css        全部样式（纸感浅色、细线分隔、响应式、打印样式）
+│   ├── js/site.js          大图灯箱、目录高亮（其余交互靠 CSS）
 │   └── img/                证书、QSL 正反面、作品封面、地图、OG 图、图标
 ├── files
 │   ├── what-is-ham-radio.pdf          科普文章 PDF（4 页）
